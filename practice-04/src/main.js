@@ -95,6 +95,7 @@ function showFormErrors(errors) {
   elements.form.reportValidity();
 }
 
+//переключает форму между созданием новой задачи и редактированием существующей 
 function setFormMode(id = null) {
   clearFormErrors();
   editingId = id;
