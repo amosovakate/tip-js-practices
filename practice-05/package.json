@@ -1,0 +1,14 @@
+{
+  "name": "practice-05",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node api/server.mjs",
+    "client": "node src/main.js",
+    "check:api": "node checks/api-server.checks.js",
+    "check:client": "node checks/api-client.checks.js",
+    "check:integration": "node checks/integration.checks.js",
+    "check:custom": "node checks/custom.checks.js",
+    "test": "npm run check:api && npm run check:client && npm run check:integration"
+  }
+}
